@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "ex1"
+version = "1.0.0"
+description = "Installing with Poetry"
+authors = ["Sylvia Riego <s.riego-d@students.42madrid.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.1.0"
+requests = "^2.31.0"
+matplotlib = "^3.7.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
